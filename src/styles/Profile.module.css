@@ -1,0 +1,34 @@
+.profileContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.avatarContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.userStats {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.statItem {
+  flex: 1;
+}
+
+.statValue {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1890ff;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}

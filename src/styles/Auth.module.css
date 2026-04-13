@@ -1,0 +1,14 @@
+.authContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 64px);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.authContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
